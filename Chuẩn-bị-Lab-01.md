@@ -9,3 +9,5 @@
 3. Dùng máy ảo tải mã độc PracticalMalwareAnalysis-Labs-Sample-master.zip 
 (https://github.com/user-attachments/files/31481665/PracticalMalwareAnalysis-Labs-Sample-master.zip)
 
+4. Phần mềm phần tích mã độc
+[PE.Explorer_setup.zip](https://github.com/user-attachments/files/32006419/PE.Explorer_setup.zip)
