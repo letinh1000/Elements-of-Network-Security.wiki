@@ -29,7 +29,9 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 * Chuẩn bị trước theo yêu cầu
 
 # B. CHUẨN BỊ MÔI TRƯỜNG
-• Kali Linux hoặc Ubuntu (dùng làm C2 server) Windows 10/11 VM (victim) Optional: FLARE-VM
+* Kali Linux hoặc Ubuntu (dùng làm C2 server) 
+* Windows 10/11 VM (victim) 
+* Optional: FLARE-VM
 
 # C. THỰC HÀNH
 **C.1 Tìm hiểu về botnet Trong phần này, sinh viên sẽ lựa chọn một trong các dự án botnet mã nguồn mở dưới đây (hoặc một dự án tương tự do sinh viên tự tìm kiếm), để tiến hành tìm hiểu và phân tích chi tiết:**
