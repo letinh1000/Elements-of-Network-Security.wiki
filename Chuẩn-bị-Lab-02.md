@@ -29,7 +29,7 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 * Chuẩn bị trước theo yêu cầu
 
 # B. CHUẨN BỊ MÔI TRƯỜNG
-* Kali Linux hoặc Ubuntu (dùng làm C2 server) 
+* Kali Linux (dùng làm C2 server) 
 * Windows 10/11 VM (victim) 
 * Optional: FLARE-VM
 
