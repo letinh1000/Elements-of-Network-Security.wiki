@@ -1,7 +1,7 @@
-# **Botnet **
+# Botnet
 Thực hành Cơ chế hoạt động của Mã độc 
 
-# **A. TỔNG QUAN **
+# A. TỔNG QUAN
 A.1 Mục tiêu 
 • Hiểu khái niệm botnet, payload, C2 server. 
 • Thiết lập và phân tích botnet mã nguồn mở. 
@@ -13,23 +13,23 @@ A.2 Thời gian thực hành
 • Chuẩn bị trước theo yêu cầu
 • Tại lớp 3 tiết. 
 
-# **B. CHUẨN BỊ MÔI TRƯỜNG **
+# B. CHUẨN BỊ MÔI TRƯỜNG 
 • Kali Linux hoặc Ubuntu (dùng làm C2 server) 
 • Windows 10/11 VM (victim) 
 • Optional: FLARE-VM
 
-# **C. THỰC HÀNH **
+# C. THỰC HÀNH 
 C.1 Tìm hiểu về botnet 
 Trong phần này, sinh viên sẽ lựa chọn một trong các dự án botnet mã nguồn mở dưới đây (hoặc 
 một dự án tương tự do sinh viên tự tìm kiếm), để tiến hành tìm hiểu và phân tích chi tiết: 
-• https://github.com/0x1CA3/Net 
-• https://github.com/wodxgod/PYbot 
-• https://github.com/TryZeroOne/Contagio 
-• https://github.com/Markus-Go/bonesi 
-• https://github.com/CirqueiraDev/KryptonC2 
-• https://github.com/0xbitx/DEDSEC_BOTNET 
+* https://github.com/0x1CA3/Net 
+* https://github.com/wodxgod/PYbot 
+* https://github.com/TryZeroOne/Contagio 
+* https://github.com/Markus-Go/bonesi 
+* https://github.com/CirqueiraDev/KryptonC2 
+* https://github.com/0xbitx/DEDSEC_BOTNET 
 
-**NHIỆM VỤ:  **
+## NHIỆM VỤ:  
 Câu 1: Tìm hiểu các khái niệm cơ bản liên quan đến botnet: định nghĩa, mục tiêu, thành phần cơ 
 bản (bot, C2 server, payload…), và vai trò của botnet trong các cuộc tấn công mạng. 
 
@@ -53,14 +53,14 @@ khiển linh hoạt hơn và nhiều tính năng hỗ trợ hiện đại hơn n
 mô-đun mở rộng, giao diện điều khiển nâng cao, và tích hợp kỹ thuật tránh bị phát hiện. 
 Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và 
 thực hành: 
-• Cobalt Strike: https://www.cobaltstrike.com/ 
-• Havoc: https://github.com/HavocFramework/Havoc 
-• Sliver https://sliver.sh/ 
-• Empire: https://bc-security.gitbook.io/empire-wiki 
-• Brute Ratel: https://bruteratel.com/ 
-• Mythic: https://github.com/its-a-feature/Mythic 
+* Cobalt Strike: https://www.cobaltstrike.com/ 
+* Havoc: https://github.com/HavocFramework/Havoc 
+* Sliver https://sliver.sh/ 
+* Empire: https://bc-security.gitbook.io/empire-wiki 
+* Brute Ratel: https://bruteratel.com/ 
+* Mythic: https://github.com/its-a-feature/Mythic 
 
-NHIỆM VỤ:  
+## NHIỆM VỤ:  
 
 Câu 4: Tìm hiểu tổng quan về hệ thống C2 đã chọn, bao gồm: 
 • Kiến trúc tổng thể: client-server, agent, mô-đun mở rộng. 
