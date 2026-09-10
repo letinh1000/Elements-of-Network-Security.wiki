@@ -54,7 +54,8 @@ Câu 3: Phân tích cơ chế giao tiếp của botnet bằng cách:
 * Sử dụng công cụ như Wireshark để bắt gói tin trao đổi giữa bot và C2. 
 * Ghi nhận lại các mẫu gói tin, lệnh trao đổi, thông tin xác thực (nếu có), định dạng dữ liệu.\n 
 * Đọc và phân tích mã nguồn của botnet để hiểu logic xử lý lệnh, mã hóa dữ liệu, hoặc kỹ thuật ẩn danh sử dụng trong quá trình giao tiếp. C.2 Tìm hiểu về Máy chủ C2 (Command and Control Server) Ở cấp độ nâng cao, máy chủ C2 (Command and Control) đóng vai trò trung tâm trong việc quản lý các thiết bị bị lây nhiễm (bots), tương tự như trong kiến trúc botnet, nhưng với khả năng điều khiển linh hoạt hơn và nhiều tính năng hỗ trợ hiện đại hơn như tự động hóa lệnh, tải payload, mô-đun mở rộng, giao diện điều khiển nâng cao, và tích hợp kỹ thuật tránh bị phát hiện. 
-* Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và thực hành:
+
+**Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và thực hành:**
 
 * Cobalt Strike: https://www.cobaltstrike.com/_
 * Havoc: https://github.com/HavocFramework/Havoc_
