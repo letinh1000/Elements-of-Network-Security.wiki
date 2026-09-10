@@ -5,7 +5,7 @@ Thực hành Cơ chế hoạt động của Mã độc
 * Sinh viên tìm hiểu và thực hành theo hướng dẫn. 
 * Báo cáo kết quả chi tiết những việc (Report) đã thực hiện, quan sát thấy và kèm ảnh 
 * chụp màn hình kết quả (nếu có); giải thích cho quan sát (nếu có), video demo (điểm * cộng) đăng tải Youtube với chế độ unlisted. 
-## Báo cáo: 
+**Báo cáo: **
 * File .PDF. Tập trung vào nội dung, không mô tả lý thuyết. 
 * Trong file báo cáo yêu cầu ghi rõ sinh viên thực hiện. 
 * Đặt tên theo định dạng: [Mã lớp]-Lab2_4SoMSSV-HoVaTen.pdf 
@@ -19,7 +19,7 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 
 
 # A. TỔNG QUAN
-## A.1 Mục tiêu 
+**A.1 Mục tiêu **
 * Hiểu khái niệm botnet, payload, C2 server. 
 * Thiết lập và phân tích botnet mã nguồn mở. 
 * Xây dựng và sử dụng máy chủ C2 (Havoc, Sliver). 
@@ -41,7 +41,7 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 * https://github.com/CirqueiraDev/KryptonC2
 * https://github.com/0xbitx/DEDSEC_BOTNET
 
-## NHIỆM VỤ TẠI LỚP:
+## NHIỆM VỤ TẠI LỚP
 Câu 1: Tìm hiểu các khái niệm cơ bản liên quan đến botnet: định nghĩa, mục tiêu, thành phần cơ bản (bot, C2 server, payload…), và vai trò của botnet trong các cuộc tấn công mạng.
 
 Câu 2: Phân tích chi tiết hoạt động của botnet đã chọn, bao gồm: 
@@ -56,12 +56,12 @@ Câu 3: Phân tích cơ chế giao tiếp của botnet bằng cách:
 * Đọc và phân tích mã nguồn của botnet để hiểu logic xử lý lệnh, mã hóa dữ liệu, hoặc kỹ thuật ẩn danh sử dụng trong quá trình giao tiếp. C.2 Tìm hiểu về Máy chủ C2 (Command and Control Server) Ở cấp độ nâng cao, máy chủ C2 (Command and Control) đóng vai trò trung tâm trong việc quản lý các thiết bị bị lây nhiễm (bots), tương tự như trong kiến trúc botnet, nhưng với khả năng điều khiển linh hoạt hơn và nhiều tính năng hỗ trợ hiện đại hơn như tự động hóa lệnh, tải payload, mô-đun mở rộng, giao diện điều khiển nâng cao, và tích hợp kỹ thuật tránh bị phát hiện. 
 * Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và thực hành:
 
-_* Cobalt Strike: https://www.cobaltstrike.com/_
-_* Havoc: https://github.com/HavocFramework/Havoc_
-_* Sliver https://sliver.sh/_
-_* Empire: https://bc-security.gitbook.io/empire-wiki_
-_* Brute Ratel: https://bruteratel.com/_
-_* Mythic: https://github.com/its-a-feature/Mythic_
+* Cobalt Strike: https://www.cobaltstrike.com/_
+* Havoc: https://github.com/HavocFramework/Havoc_
+* Sliver https://sliver.sh/_
+* Empire: https://bc-security.gitbook.io/empire-wiki_
+* Brute Ratel: https://bruteratel.com/_
+* Mythic: https://github.com/its-a-feature/Mythic_
 
 
 Câu 4: Tìm hiểu tổng quan về hệ thống C2 đã chọn, bao gồm: 
@@ -69,7 +69,7 @@ Câu 4: Tìm hiểu tổng quan về hệ thống C2 đã chọn, bao gồm:
 * Các thành phần chính: listener, payload, communication handler, implant, UI console… 
 * Yêu cầu về hệ điều hành, ngôn ngữ lập trình, cơ sở dữ liệu.
 
-## NHIỆM VỤ VỀ NHÀ:
+## NHIỆM VỤ VỀ NHÀ
 Câu 5: Cài đặt và xây dựng máy chủ C2: 
 * Hướng dẫn thiết lập môi trường lab cho máy chủ C2 (Linux hoặc Docker).
 * Tạo payload và deploy agent trên máy victim. 
