@@ -32,7 +32,7 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 • Kali Linux hoặc Ubuntu (dùng làm C2 server) Windows 10/11 VM (victim) Optional: FLARE-VM
 
 # C. THỰC HÀNH
-## C.1 Tìm hiểu về botnet Trong phần này, sinh viên sẽ lựa chọn một trong các dự án botnet mã nguồn mở dưới đây (hoặc một dự án tương tự do sinh viên tự tìm kiếm), để tiến hành tìm hiểu và phân tích chi tiết:
+**C.1 Tìm hiểu về botnet Trong phần này, sinh viên sẽ lựa chọn một trong các dự án botnet mã nguồn mở dưới đây (hoặc một dự án tương tự do sinh viên tự tìm kiếm), để tiến hành tìm hiểu và phân tích chi tiết:**
 
 * https://github.com/0x1CA3/Net
 * https://github.com/wodxgod/PYbot
@@ -53,14 +53,15 @@ Câu 3: Phân tích cơ chế giao tiếp của botnet bằng cách:
 * Biên dịch lại mã nguồn và chạy thử nghiệm trong môi trường mô phỏng (VM). 
 * Sử dụng công cụ như Wireshark để bắt gói tin trao đổi giữa bot và C2. 
 * Ghi nhận lại các mẫu gói tin, lệnh trao đổi, thông tin xác thực (nếu có), định dạng dữ liệu.\n 
-* Đọc và phân tích mã nguồn của botnet để hiểu logic xử lý lệnh, mã hóa dữ liệu, hoặc kỹ thuật ẩn danh sử dụng trong quá trình giao tiếp. C.2 Tìm hiểu về Máy chủ C2 (Command and Control Server) Ở cấp độ nâng cao, máy chủ C2 (Command and Control) đóng vai trò trung tâm trong việc quản lý các thiết bị bị lây nhiễm (bots), tương tự như trong kiến trúc botnet, nhưng với khả năng điều khiển linh hoạt hơn và nhiều tính năng hỗ trợ hiện đại hơn như tự động hóa lệnh, tải payload, mô-đun mở rộng, giao diện điều khiển nâng cao, và tích hợp kỹ thuật tránh bị phát hiện. Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và thực hành:
+* Đọc và phân tích mã nguồn của botnet để hiểu logic xử lý lệnh, mã hóa dữ liệu, hoặc kỹ thuật ẩn danh sử dụng trong quá trình giao tiếp. C.2 Tìm hiểu về Máy chủ C2 (Command and Control Server) Ở cấp độ nâng cao, máy chủ C2 (Command and Control) đóng vai trò trung tâm trong việc quản lý các thiết bị bị lây nhiễm (bots), tương tự như trong kiến trúc botnet, nhưng với khả năng điều khiển linh hoạt hơn và nhiều tính năng hỗ trợ hiện đại hơn như tự động hóa lệnh, tải payload, mô-đun mở rộng, giao diện điều khiển nâng cao, và tích hợp kỹ thuật tránh bị phát hiện. 
+* Sinh viên cần lựa chọn một nền tảng máy chủ C2 phổ biến dưới đây để tiến hành nghiên cứu và thực hành:
 
-* Cobalt Strike: https://www.cobaltstrike.com/
-* Havoc: https://github.com/HavocFramework/Havoc
-* Sliver https://sliver.sh/
-* Empire: https://bc-security.gitbook.io/empire-wiki
-* Brute Ratel: https://bruteratel.com/
-* Mythic: https://github.com/its-a-feature/Mythic
+_* Cobalt Strike: https://www.cobaltstrike.com/_
+_* Havoc: https://github.com/HavocFramework/Havoc_
+_* Sliver https://sliver.sh/_
+_* Empire: https://bc-security.gitbook.io/empire-wiki_
+_* Brute Ratel: https://bruteratel.com/_
+_* Mythic: https://github.com/its-a-feature/Mythic_
 
 
 Câu 4: Tìm hiểu tổng quan về hệ thống C2 đã chọn, bao gồm: 
