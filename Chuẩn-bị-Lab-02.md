@@ -4,9 +4,8 @@ Thực hành Cơ chế hoạt động của Mã độc
 # YÊU CẦU BÁO CÁO
 * Sinh viên tìm hiểu và thực hành theo hướng dẫn. 
 * Báo cáo kết quả chi tiết những việc (Report) đã thực hiện, quan sát thấy và kèm ảnh 
-* chụp màn hình kết quả (nếu có); giải thích cho quan sát (nếu có), video demo (điểm 
-* cộng) đăng tải Youtube với chế độ unlisted. 
-* Báo cáo: 
+* chụp màn hình kết quả (nếu có); giải thích cho quan sát (nếu có), video demo (điểm * cộng) đăng tải Youtube với chế độ unlisted. 
+## Báo cáo: 
 * File .PDF. Tập trung vào nội dung, không mô tả lý thuyết. 
 * Trong file báo cáo yêu cầu ghi rõ sinh viên thực hiện. 
 * Đặt tên theo định dạng: [Mã lớp]-Lab2_4SoMSSV-HoVaTen.pdf 
@@ -15,8 +14,7 @@ Thực hành Cơ chế hoạt động của Mã độc
 * Nộp file báo cáo trên theo thời gian đã thống nhất tại Bài thực hành 2 trên Sakai
 * Đánh giá: Sinh viên hiểu và tự thực hiện được bài thực hành. Khuyến khích: 
 * Chuẩn bị tốt và đóng góp tích cực tại lớp. 
-* Có nội dung mở rộng, ứng dụng trong kịch bản phức tạp hơn, có đóng góp xây dựng bài 
-* thực hành.  
+* Có nội dung mở rộng, ứng dụng trong kịch bản phức tạp hơn, có đóng góp xây dựng bài thực hành.  
 _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 
 
@@ -43,7 +41,7 @@ C.1 Tìm hiểu về botnet Trong phần này, sinh viên sẽ lựa chọn mộ
 * https://github.com/CirqueiraDev/KryptonC2
 * https://github.com/0xbitx/DEDSEC_BOTNET
 
-## NHIỆM VỤ:
+## NHIỆM VỤ TẠI LỚP:
 Câu 1: Tìm hiểu các khái niệm cơ bản liên quan đến botnet: định nghĩa, mục tiêu, thành phần cơ bản (bot, C2 server, payload…), và vai trò của botnet trong các cuộc tấn công mạng.
 
 Câu 2: Phân tích chi tiết hoạt động của botnet đã chọn, bao gồm: 
@@ -64,12 +62,13 @@ Câu 3: Phân tích cơ chế giao tiếp của botnet bằng cách:
 * Brute Ratel: https://bruteratel.com/
 * Mythic: https://github.com/its-a-feature/Mythic
 
-## NHIỆM VỤ:
+
 Câu 4: Tìm hiểu tổng quan về hệ thống C2 đã chọn, bao gồm: 
 * Kiến trúc tổng thể: client-server, agent, mô-đun mở rộng. 
 * Các thành phần chính: listener, payload, communication handler, implant, UI console… 
 * Yêu cầu về hệ điều hành, ngôn ngữ lập trình, cơ sở dữ liệu.
 
+## NHIỆM VỤ VỀ NHÀ:
 Câu 5: Cài đặt và xây dựng máy chủ C2: 
 * Hướng dẫn thiết lập môi trường lab cho máy chủ C2 (Linux hoặc Docker).
 * Tạo payload và deploy agent trên máy victim. 
