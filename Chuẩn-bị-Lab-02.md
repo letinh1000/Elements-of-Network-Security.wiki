@@ -19,4 +19,4 @@ Thực hành Cơ chế hoạt động của Mã độc
 _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm. _
 
 Hướng dẫn tại đây:
-[Lab-2-Simple-Botnet.pdf](https://github.com/user-attachments/files/32032716/Lab-2-Simple-Botnet.pdf)
+[Lab-2-Simple-Botnet.pdf](https://github.com/user-attachments/files/32055703/Lab-2-Simple-Botnet.pdf)
