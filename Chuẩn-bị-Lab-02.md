@@ -19,7 +19,7 @@ _Bài sao chép, trễ,… sẽ được xử lý tùy mức độ vi phạm._
 
 
 # A. TỔNG QUAN
-**A.1 Mục tiêu **
+**A.1 Mục tiêu**
 * Hiểu khái niệm botnet, payload, C2 server. 
 * Thiết lập và phân tích botnet mã nguồn mở. 
 * Xây dựng và sử dụng máy chủ C2 (Havoc, Sliver). 
