@@ -35,7 +35,7 @@ Bạn hãy sử dụng hướng dẫn như bên trên để thực hiện tính 
 các thông tin bên dưới, ghi lại kết quả vào file trả lời và nhận xét về độ dài của các
 HMAC thu được:
 - Thông điệp:
-"Chúc mừng bạn đã mua hàng lần thứ mười! Hãy tặng một ly cà phê và một chiếc bánh ngọt miễn phí khi bạn cho nhân viên thu ngân xem tin nhắn này!"
+"Chuc mung ban da mua hang lan thu muoi! Hay tang mot ly ca phe va mot chiec banh ngot mien phi khi ban cho nhan vien thu ngan xem tin nhan nay!"
 - Hàm Hash:
 Chọn các loại hàm hash: MD5, SHA-1, SHA-256, SHA-512
 - Biến thể (variant):
