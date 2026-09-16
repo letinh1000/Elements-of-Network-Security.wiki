@@ -1,3 +1,4 @@
+*Mã xác thực thông điệp MAC*
 I. MỤC TIÊU
 - Cung cấp kiến thức về mã xác thực thông điệp MAC, tạo mã xác thực thông điệp sử dụng
 hàm hash (HMAC) sử dụng công cụ Cryptool.
