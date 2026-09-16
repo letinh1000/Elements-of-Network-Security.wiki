@@ -1,8 +1,6 @@
 I. MỤC TIÊU
 - Cung cấp kiến thức về mã xác thực thông điệp MAC, tạo mã xác thực thông điệp sử dụng
 hàm hash (HMAC) sử dụng công cụ Cryptool.
-- Cung cấp kiến thức về chữ ký số, demo các bước tạo chữ ký số trên thông điệp sử dụng
-công cụ Cryptool.
 II. CHUẨN BỊ TRƯỚC KHI THỰC HIỆN BÀI THỰC HÀNH
 - Cài đặt công cụ CrypTool 1 
 III. CÁCH THỨC VÀ HẠN CHÓT NỘP BÀI
