@@ -1,4 +1,15 @@
 *Chữ ký số*
+
+I. MỤC TIÊU
+- Cung cấp kiến thức về chữ ký số, demo các bước tạo chữ ký số trên thông điệp sử dụng
+công cụ Cryptool.
+II. CHUẨN BỊ TRƯỚC KHI THỰC HIỆN BÀI THỰC HÀNH
+- Cài đặt công cụ CrypTool 1 
+III. CÁCH THỨC VÀ HẠN CHÓT NỘP BÀI
+- Sinh viên trả lời tất cả các câu hỏi trong bài thực hành vào báo cáo mẫu
+[LAB 1-1 Báo cáo.docx](https://github.com/user-attachments/files/32287764/LAB.1-1.Bao.cao.docx)
+- Thời gian để thực hiện bài Lab là 1 ngày.
+IV. NỘI DUNG THỰC HIỆN
 I. Tìm hiểu chữ ký số
 Chữ ký số là một sơ đồ toán học để chứng minh tính xác thực của các thông điệp hoặc
 tài liệu kỹ thuật số, Chữ ký số cung cấp khả năng:
