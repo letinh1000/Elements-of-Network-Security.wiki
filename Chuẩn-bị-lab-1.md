@@ -7,7 +7,7 @@ II. CHUẨN BỊ TRƯỚC KHI THỰC HIỆN BÀI THỰC HÀNH
 - Sinh viên ôn tập lại phần lý thuyết chương 4.
 - Cài đặt công cụ CrypTool 1 (
 III. CÁCH THỨC VÀ HẠN CHÓT NỘP BÀI
-- Sinh viên trả lời tất cả các câu hỏi trong bài thực hành vào file <MSSV>_Lab03.docx (sử
+- Sinh viên trả lời tất cả các câu hỏi trong bài thực hành vào file <MSSV>_Lab01.docx (sử
 dụng mẫu file trả lời được đính kèm) và nộp bài theo deadline của bài Lab03 ở LMS, không
 nhận bài nộp qua email hay các hình thức khác.
 - Thời gian để thực hiện bài Lab là 14 ngày.
