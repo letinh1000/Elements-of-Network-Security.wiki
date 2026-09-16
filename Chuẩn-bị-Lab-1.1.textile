@@ -1,0 +1,58 @@
+*Chữ ký số*
+I. Tìm hiểu chữ ký số
+Chữ ký số là một sơ đồ toán học để chứng minh tính xác thực của các thông điệp hoặc
+tài liệu kỹ thuật số, Chữ ký số cung cấp khả năng:
+- Xác minh tác giả, ngày giờ đã ký (xác thực)
+- Toàn vẹn thông điệp (toàn vẹn)
+- Được xác minh bởi một tổ chức thứ 3 để giải quyết tranh chấp (chống thoái thác)
+Chữ ký số được tạo ra theo sơ đồ như sau:
+<img width="805" height="552" alt="image" src="https://github.com/user-attachments/assets/589f567d-7fa4-4d26-9e90-ba446549c2ef" />
+
+II. Bài tập
+Câu 1. Mô phỏng chữ ký số bằng chương trình Cryptool, thực hiện theo các bước như
+hướng dẫn tham khảo bên dưới, với đầu vào là tập tin msg.txt chứa thông tên đầy đủ
+và mã số sinh viên. Chụp ảnh màn hình từng bước như phần tham khảo.
+Ví dụ: sinh viên có tên Nguyễn Văn Anh và MSSV là 32123456 , tập tin msg.txt có nội
+dung như sau:
+`Ten: Nguyen Van Anh`
+`MSSV: 32123456`
+`Lab 1.1 Digital Signature`
+
+Các bước tham khảo:
+1. Từ giao diện của chương trình Cryptool, chọn menu “Digital Signatures/PKI” →
+“Signature Demonstration (Signature Generation)”
+<img width="594" height="573" alt="image" src="https://github.com/user-attachments/assets/114161a8-8c02-4c81-b33c-4eaf64289676" />
+2. Chọn “Select hash function”. Chọn MD5 (hoặc một giải thuật hash khác) và nhấn
+OK.
+3. Chọn “Generate Key” và “Generate prime numbers” trong hộp thoại step by step
+Signature Generation
+<img width="518" height="502" alt="image" src="https://github.com/user-attachments/assets/de59c4e9-c787-4411-8e95-05960471a6dc" />
+4. Nhập cân dưới: 2^150 và cận trên: 2^151. Sau đó nhấn nút Generate prime
+numbers và apply primes. 
+
+5. Nhấn nút Store key 
+<img width="659" height="468" alt="image" src="https://github.com/user-attachments/assets/1478d065-57d2-4db0-beca-1c46bdcdb0df" />
+6. Nhấn nút Provide certificate, nhập vào
+- Name (nhập thông tin họ và chữ lót của sinh viên): Smith
+- First name (nhập tên của sinh viên): Mary
+- Key identifier (<tên> key): Mary key
+- PIN: cryptool
+- PIN verification: cryptool
+<img width="601" height="214" alt="image" src="https://github.com/user-attachments/assets/07acba3d-9fc5-4d1c-b3df-7486583ee11d" />
+7. Nhấn nút “Create Certificate and PSE”. 
+8. Chọn “Compute hash value”. 
+9. Chọn “Encrypt hash value”. 
+10. Chọn “Generate signature”. 
+11. Chọn “Store signature”. 
+12. Nhấn nút OK, chúng ta được thông điệp và chữ ký số như hình bên dưới. 
+<img width="833" height="516" alt="image" src="https://github.com/user-attachments/assets/a777b228-9531-42be-a3fe-d461eccf8133" />
+
+Câu 2. Hãy cho biết các yêu cầu của chữ ký số?
+
+Câu 3. Hãy giải thích 2 tranh chấp có thể xảy ra khi sử dụng mã xác thực thông điệp
+MAC (người gởi thoái thác đã gởi thông điệp, người nhận thoái thác đã nhận thông
+điệp), chữ ký số giúp giải quyết vấn đề này như thế nào?
+
+
+
+
