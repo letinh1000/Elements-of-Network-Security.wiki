@@ -4,9 +4,11 @@ hàm hash (HMAC) sử dụng công cụ Cryptool.
 - Cung cấp kiến thức về chữ ký số, demo các bước tạo chữ ký số trên thông điệp sử dụng
 công cụ Cryptool.
 II. CHUẨN BỊ TRƯỚC KHI THỰC HIỆN BÀI THỰC HÀNH
-- Cài đặt công cụ CrypTool 1 (
+- Cài đặt công cụ CrypTool 1 
 III. CÁCH THỨC VÀ HẠN CHÓT NỘP BÀI
-- Sinh viên trả lời tất cả các câu hỏi trong bài thực hành vào file <MSSV>_Lab01.docx 
+- Sinh viên trả lời tất cả các câu hỏi trong bài thực hành vào báo cáo mẫu
+[LAB 1-1 Báo cáo.docx](https://github.com/user-attachments/files/32287764/LAB.1-1.Bao.cao.docx)
+
 - Thời gian để thực hiện bài Lab là 1 ngày.
 IV. NỘI DUNG THỰC HIỆN
 Phần 1. Mã xác thực thông điệp MAC
