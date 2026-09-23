@@ -1,4 +1,4 @@
-# Thực hiện bài Lab 01 Chuẩn bị theo từng bước:
+# Thực hiện bài Lab 02 Chuẩn bị theo từng bước:
 
 1. Hướng dẫn cài đặt VirtualBox và cô lập máy ảo
 (https://github.com/user-attachments/files/31481522/Huong.dan.cai.dat.va.co.lap.VirtualBox.on.Win11.pdf)
