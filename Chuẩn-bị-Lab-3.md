@@ -8,8 +8,8 @@ Thực hành Cơ chế hoạt động của Mã độc
 **Báo cáo: **
 * File .PDF. Tập trung vào nội dung, không mô tả lý thuyết. 
 * Trong file báo cáo yêu cầu ghi rõ sinh viên thực hiện. 
-* Đặt tên theo định dạng: [Mã lớp]-Lab2_4SoMSSV-HoVaTen.pdf 
-* **Ví dụ: [CMU-CS 376 CIS]-Lab2_1552-LeVanA.pdf **
+* Đặt tên theo định dạng: [Mã lớp]-Lab3_4SoMSSV-HoVaTen.pdf 
+* **Ví dụ: [CMU-CS 376 CIS]-Lab3_1552-LeVanA.pdf **
 * Nếu báo cáo có nhiều file, nén tất cả file vào file .ZIP với cùng tên file báo cáo. 
 * Nộp file báo cáo trên theo thời gian đã thống nhất tại Bài thực hành 2 trên Sakai
 * Đánh giá: Sinh viên hiểu và tự thực hiện được bài thực hành. Khuyến khích: 
