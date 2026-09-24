@@ -4,5 +4,5 @@ Triển khai Firewall và IDS
 
 01. Cài đặt pfsense: 
 [01. pfSense Setup va Configuration.pdf](https://github.com/user-attachments/files/32605463/01.pfSense.Setup.va.Configuration.pdf)
-02. Cài đặt Setup Suricata on pfSense.
+02. Cài đặt Suricata on pfSense.
 [02. Setup Suricata on pfSense.pdf](https://github.com/user-attachments/files/32603570/02.Setup.Suricata.on.pfSense.pdf)
