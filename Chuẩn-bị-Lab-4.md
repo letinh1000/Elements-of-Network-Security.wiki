@@ -7,6 +7,6 @@ Triển khai Firewall và IDS/IPS
 02. Cài đặt Suricata on pfSense.
 [02. Setup Suricata on pfSense.pdf](https://github.com/user-attachments/files/32603570/02.Setup.Suricata.on.pfSense.pdf)
 03. Cấu hình Suricata_pfSense.
-[03. Thuc_Hanh_Suricata_pfSense.pdf](https://github.com/user-attachments/files/35410133/03.Thuc_Hanh_Suricata_pfSense.pdf)
+[03. Thuc_Hanh_Suricata_pfSense.pdf](https://github.com/user-attachments/files/35411055/03.Thuc_Hanh_Suricata_pfSense.pdf)
 04. Viết báo cáo theo mẫu dưới đặt tên: Lab4_HoVaTen_MaSV.pdf
-[04. Report.docx](https://github.com/user-attachments/files/35410145/04.Report.docx)
+[04. Report.docx](https://github.com/user-attachments/files/35411059/04.Report.docx)
